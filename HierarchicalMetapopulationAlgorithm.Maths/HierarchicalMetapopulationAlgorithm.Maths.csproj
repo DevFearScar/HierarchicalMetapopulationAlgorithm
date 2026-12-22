@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>Hma.Maths</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\HierarchicalMetapopulationAlgorithm\HierarchicalMetapopulationAlgorithm.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Aglomera" Version="1.1.1" />
+  </ItemGroup>
+
+</Project>
