@@ -5,7 +5,7 @@ namespace Hma;
 /// Решение-кандидат формируется возмущением текущего решения нормальным распределением: y = x_k + N(0, 1)
 /// и принимается с вероятностью exp(-(f(y) - f(x_k)) / T).
 /// </summary>
-internal sealed class PopulationInitializer(
+public sealed class PopulationInitializer(
     Settings settings,
     IFitnessFunction fitnessFunction)
 {
