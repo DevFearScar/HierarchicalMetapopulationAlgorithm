@@ -1,0 +1,10 @@
+root = true
+
+[*.cs]
+charset = utf-8
+indent_style = space
+indent_size = 4
+
+# Плоские корневые пространства имен (Hma, Hma.Maths) без привязки к именам подпапок
+dotnet_diagnostic.IDE0130.severity = none
+resharper_check_namespace_highlighting = none

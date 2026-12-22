@@ -283,7 +283,7 @@ using Hma.Maths;
 var searchSpace = new SearchSpace(dimensions: 30, lowerBound: -5.12, upperBound: 5.12);
 
 // Пример целевой функции: 30-мерная функция Растригина (f(x) >= 0)
-var rastrigin = FitnessFunction.Create(
+var rastrigin = FitnessFunctionUtils.Create(
     "Rastrigin30D",
     x => 10.0 * x.Count + x.Sum(v => v * v - 10.0 * Math.Cos(2.0 * Math.PI * v)));
 
